@@ -1,0 +1,18 @@
+{
+  "name": "monipix-gif-maker",
+  "displayName": "Monipix GIF Maker",
+  "version": "1.0.0",
+  "description": "Turn MP4, MOV, WebM, and MKV video clips into crisp animated GIFs with custom FPS and width using Monipix GIF Maker.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/tools/video-to-gif",
+  "repository": "https://github.com/monipix/ai-gif-maker-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Turn seconds 2 to 7 of this video into a smooth 15 FPS, 480px animated GIF",
+    "Convert the first 8 seconds of this screen recording into a crisp 640px demo GIF",
+    "Make a compact 3-second 10 FPS reaction GIF at 320px wide from 10s to 13s"
+  ]
+}

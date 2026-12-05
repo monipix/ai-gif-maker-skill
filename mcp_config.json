@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "api": {
+      "serverUrl": "https://gif-maker.plugins.monipix.com/mcp"
+    }
+  }
+}
